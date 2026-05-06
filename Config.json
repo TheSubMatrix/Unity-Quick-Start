@@ -1,39 +1,23 @@
 {
-  "repo_name": "Final Project",
-  "repo_description": "",
-  "private": false,
+"working_repo": {
+    "name": "Final-Project",
+    "description": "The final project for SGD",
+    "private": false,
+    "local_path": "D:\\Unity\\Projects\\Final Project"
+},
+"documentation_repo": {
+    "name": "Final-Project-Documentation",
+    "description": "The documentation for the final project",
+    "private": false,
+    "local_path": "D:\\Unity\\Projects\\Final Project Documentation"
+},
   "collaborators": [
     {
-      "name": "Irina",
-      "username": "",
+      "name": "Wyatt",
+      "username": "Skyfall1235",
       "email": "",
       "permission": "admin"
-    },
-    {
-      "name": "Logan",
-      "username": "",
-      "email": "",
-      "permission": "admin"
-    },
-    {
-      "name": "Asher",
-      "username": "",
-      "email": "",
-      "permission": "maintain"
-    },
-    {
-      "name": "Lily",
-      "username": "",
-      "email": "",
-      "permission": "maintain"
-    },
-    {
-      "name": "Sasha",
-      "username": "",
-      "email": "",
-      "permission": "maintain"
     }
   ],
-  "unity_path" : "F:\\Programs\\Unity\\Editors\\6000.3.6f1\\Editor",
-  "unity_project_path" : "F:\\Programs\\Unity\\Projects\\FinalProject"
+  "unity_path" : "D:\\Unity\\Versions\\6000.3.6f1\\Editor"
 }
