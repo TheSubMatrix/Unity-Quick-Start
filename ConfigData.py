@@ -11,7 +11,7 @@ class ConfigData:
     @staticmethod
     def create_from_config(data):
         config = ConfigData()
-        config.repo_name = data["repo_name"]
+        config.repo_name = data["repo_name"].replace(" ", "-")
         config.repo_description = data["repo_description"]
         config.private = data["private"]
         config.collaborators = [CollaboratorData.create_from_config(c) for c in data["collaborators"]]

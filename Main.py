@@ -48,11 +48,12 @@ def create_unity_project(config):
     shutil.copytree(templates, config.unity_project_path, dirs_exist_ok=True)
 
 def push_to_github(config, repo):
-    """Push the Unity project to GitHub"""
+    """Push the Unity project to GitHub using the given config and repo"""
     project_path = config.unity_project_path
     remote_url = repo["html_url"]
     subprocess.run(["git", "init"], cwd=project_path, check=True)
     subprocess.run(["git", "lfs", "install"], cwd=project_path, check=True)
+    subprocess.run(["git", "checkout", "-b", "main"], cwd=project_path, check=True)
     subprocess.run(["git", "remote", "add", "origin", remote_url], cwd=project_path, check=True)
     subprocess.run(["git", "pull", "origin", "main", "--allow-unrelated-histories"], cwd=project_path, check=True)
     subprocess.run(["git", "add", "."], cwd=project_path, check=True)
