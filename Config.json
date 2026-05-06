@@ -1,0 +1,39 @@
+{
+  "repo_name": "Final Project",
+  "repo_description": "",
+  "private": false,
+  "collaborators": [
+    {
+      "name": "Irina",
+      "username": "",
+      "email": "",
+      "permission": "admin"
+    },
+    {
+      "name": "Logan",
+      "username": "",
+      "email": "",
+      "permission": "admin"
+    },
+    {
+      "name": "Asher",
+      "username": "",
+      "email": "",
+      "permission": "maintain"
+    },
+    {
+      "name": "Lily",
+      "username": "",
+      "email": "",
+      "permission": "maintain"
+    },
+    {
+      "name": "Sasha",
+      "username": "",
+      "email": "",
+      "permission": "maintain"
+    }
+  ],
+  "unity_path" : "F:\\Programs\\Unity\\Editors\\6000.3.6f1\\Editor",
+  "unity_project_path" : "F:\\Programs\\Unity\\Projects\\FinalProject"
+}
