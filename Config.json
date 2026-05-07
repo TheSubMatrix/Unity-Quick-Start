@@ -1,16 +1,16 @@
 {
-"working_repo": {
+  "working_repo": {
     "name": "Final-Project",
     "description": "The final project for SGD",
     "private": false,
     "local_path": "D:\\Unity\\Projects\\Final Project"
-},
-"documentation_repo": {
+  },
+  "documentation_repo": {
     "name": "Final-Project-Documentation",
     "description": "The documentation for the final project",
     "private": false,
     "local_path": "D:\\Unity\\Projects\\Final Project Documentation"
-},
+  },
   "collaborators": [
     {
       "name": "Wyatt",
@@ -19,5 +19,29 @@
       "permission": "admin"
     }
   ],
-  "unity_path" : "D:\\Unity\\Versions\\6000.3.6f1\\Editor"
+  "unity_path": "D:\\Unity\\Versions\\6000.3.6f1\\Editor",
+  "files_to_configure": [
+    {
+      "path": "Doxyfile",
+      "configurator": "DoxyfileConfigurator",
+      "replacements": [
+        {
+          "resolver": "LiteralResolver",
+          "key": "PROJECT_NAME",
+          "value": "Final Project"
+        }
+      ]
+    },
+    {
+      "path": ".github/workflows/GenerateDocumentation.yml",
+      "configurator": "YamlConfigurator",
+      "replacements": [
+        {
+          "resolver": "ConfigFileResolver",
+          "key": "DOCS_REPO_NAME",
+          "value": "documentation_repo.name"
+        }
+      ]
+    }
+  ]
 }
